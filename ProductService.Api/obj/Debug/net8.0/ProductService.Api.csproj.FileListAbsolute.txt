@@ -1,0 +1,11 @@
+D:\All\TH KT&TKPM\Microservices\ProductService.Api\bin\Debug\net8.0\ProductService.Api.deps.json
+D:\All\TH KT&TKPM\Microservices\ProductService.Api\bin\Debug\net8.0\ProductService.Api.dll
+D:\All\TH KT&TKPM\Microservices\ProductService.Api\bin\Debug\net8.0\ProductService.Api.pdb
+D:\All\TH KT&TKPM\Microservices\ProductService.Api\obj\Debug\net8.0\ProductService.Api.GeneratedMSBuildEditorConfig.editorconfig
+D:\All\TH KT&TKPM\Microservices\ProductService.Api\obj\Debug\net8.0\ProductService.Api.AssemblyInfoInputs.cache
+D:\All\TH KT&TKPM\Microservices\ProductService.Api\obj\Debug\net8.0\ProductService.Api.AssemblyInfo.cs
+D:\All\TH KT&TKPM\Microservices\ProductService.Api\obj\Debug\net8.0\ProductService.Api.csproj.CoreCompileInputs.cache
+D:\All\TH KT&TKPM\Microservices\ProductService.Api\obj\Debug\net8.0\ProductService.Api.dll
+D:\All\TH KT&TKPM\Microservices\ProductService.Api\obj\Debug\net8.0\refint\ProductService.Api.dll
+D:\All\TH KT&TKPM\Microservices\ProductService.Api\obj\Debug\net8.0\ProductService.Api.pdb
+D:\All\TH KT&TKPM\Microservices\ProductService.Api\obj\Debug\net8.0\ref\ProductService.Api.dll

@@ -1,0 +1,11 @@
+D:\All\TH KT&TKPM\Microservices\ChatService.Api\bin\Debug\net8.0\ChatService.Api.deps.json
+D:\All\TH KT&TKPM\Microservices\ChatService.Api\bin\Debug\net8.0\ChatService.Api.dll
+D:\All\TH KT&TKPM\Microservices\ChatService.Api\bin\Debug\net8.0\ChatService.Api.pdb
+D:\All\TH KT&TKPM\Microservices\ChatService.Api\obj\Debug\net8.0\ChatService.Api.GeneratedMSBuildEditorConfig.editorconfig
+D:\All\TH KT&TKPM\Microservices\ChatService.Api\obj\Debug\net8.0\ChatService.Api.AssemblyInfoInputs.cache
+D:\All\TH KT&TKPM\Microservices\ChatService.Api\obj\Debug\net8.0\ChatService.Api.AssemblyInfo.cs
+D:\All\TH KT&TKPM\Microservices\ChatService.Api\obj\Debug\net8.0\ChatService.Api.csproj.CoreCompileInputs.cache
+D:\All\TH KT&TKPM\Microservices\ChatService.Api\obj\Debug\net8.0\ChatService.Api.dll
+D:\All\TH KT&TKPM\Microservices\ChatService.Api\obj\Debug\net8.0\refint\ChatService.Api.dll
+D:\All\TH KT&TKPM\Microservices\ChatService.Api\obj\Debug\net8.0\ChatService.Api.pdb
+D:\All\TH KT&TKPM\Microservices\ChatService.Api\obj\Debug\net8.0\ref\ChatService.Api.dll

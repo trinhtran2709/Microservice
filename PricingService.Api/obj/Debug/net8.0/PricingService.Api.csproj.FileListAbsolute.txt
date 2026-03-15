@@ -1,0 +1,11 @@
+D:\All\TH KT&TKPM\Microservices\PricingService.Api\bin\Debug\net8.0\PricingService.Api.deps.json
+D:\All\TH KT&TKPM\Microservices\PricingService.Api\bin\Debug\net8.0\PricingService.Api.dll
+D:\All\TH KT&TKPM\Microservices\PricingService.Api\bin\Debug\net8.0\PricingService.Api.pdb
+D:\All\TH KT&TKPM\Microservices\PricingService.Api\obj\Debug\net8.0\PricingService.Api.GeneratedMSBuildEditorConfig.editorconfig
+D:\All\TH KT&TKPM\Microservices\PricingService.Api\obj\Debug\net8.0\PricingService.Api.AssemblyInfoInputs.cache
+D:\All\TH KT&TKPM\Microservices\PricingService.Api\obj\Debug\net8.0\PricingService.Api.AssemblyInfo.cs
+D:\All\TH KT&TKPM\Microservices\PricingService.Api\obj\Debug\net8.0\PricingService.Api.csproj.CoreCompileInputs.cache
+D:\All\TH KT&TKPM\Microservices\PricingService.Api\obj\Debug\net8.0\PricingService.Api.dll
+D:\All\TH KT&TKPM\Microservices\PricingService.Api\obj\Debug\net8.0\refint\PricingService.Api.dll
+D:\All\TH KT&TKPM\Microservices\PricingService.Api\obj\Debug\net8.0\PricingService.Api.pdb
+D:\All\TH KT&TKPM\Microservices\PricingService.Api\obj\Debug\net8.0\ref\PricingService.Api.dll
