@@ -1,38 +1,22 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\All\\TH KT\u0026TKPM\\Microservices\\",
+  "WorkspaceRootPath": "D:\\All\\TH_KT_TKPM\\Microservices\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{3A1C2B40-3FB4-481A-A516-28F1662A4D07}|ProductService\\ProductService.csproj|d:\\all\\th kt\u0026tkpm\\microservices\\productservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3A1C2B40-3FB4-481A-A516-28F1662A4D07}|ProductService\\ProductService.csproj|solutionrelative:productservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A11FE5D7-7D5B-4CA4-975D-B7ED69AD1EC2}|PricingService\\PricingService.csproj|d:\\all\\th_kt_tkpm\\microservices\\pricingservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A11FE5D7-7D5B-4CA4-975D-B7ED69AD1EC2}|PricingService\\PricingService.csproj|solutionrelative:pricingservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A11FE5D7-7D5B-4CA4-975D-B7ED69AD1EC2}|PricingService\\PricingService.csproj|d:\\all\\th kt\u0026tkpm\\microservices\\pricingservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A11FE5D7-7D5B-4CA4-975D-B7ED69AD1EC2}|PricingService\\PricingService.csproj|solutionrelative:pricingservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{73024E7E-3158-4C46-9021-8007337D177A}|PolicyService\\PolicyService.csproj|d:\\all\\th_kt_tkpm\\microservices\\policyservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{73024E7E-3158-4C46-9021-8007337D177A}|PolicyService\\PolicyService.csproj|solutionrelative:policyservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{73024E7E-3158-4C46-9021-8007337D177A}|PolicyService\\PolicyService.csproj|d:\\all\\th kt\u0026tkpm\\microservices\\policyservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{73024E7E-3158-4C46-9021-8007337D177A}|PolicyService\\PolicyService.csproj|solutionrelative:policyservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{73024E7E-3158-4C46-9021-8007337D177A}|PolicyService\\PolicyService.csproj|d:\\all\\th_kt_tkpm\\microservices\\policyservice\\policyservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{73024E7E-3158-4C46-9021-8007337D177A}|PolicyService\\PolicyService.csproj|solutionrelative:policyservice\\policyservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{964098E7-B80D-4C32-9DD6-7B8113FEA29A}|PolicySearchService\\PolicySearchService.csproj|d:\\all\\th kt\u0026tkpm\\microservices\\policysearchservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{964098E7-B80D-4C32-9DD6-7B8113FEA29A}|PolicySearchService\\PolicySearchService.csproj|solutionrelative:policysearchservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{910FAC8D-C735-41E1-AFF3-51E260D9B2AD}|PaymentService\\PaymentService.csproj|d:\\all\\th kt\u0026tkpm\\microservices\\paymentservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{910FAC8D-C735-41E1-AFF3-51E260D9B2AD}|PaymentService\\PaymentService.csproj|solutionrelative:paymentservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{80D886FE-B0BA-4064-AAD5-A7FB267E35B2}|DocumentsService\\DocumentsService.csproj|d:\\all\\th kt\u0026tkpm\\microservices\\documentsservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{80D886FE-B0BA-4064-AAD5-A7FB267E35B2}|DocumentsService\\DocumentsService.csproj|solutionrelative:documentsservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{99F7D1BF-3571-4E1E-8A4A-05AD1A4231A6}|ChatService\\ChatService.csproj|d:\\all\\th kt\u0026tkpm\\microservices\\chatservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{99F7D1BF-3571-4E1E-8A4A-05AD1A4231A6}|ChatService\\ChatService.csproj|solutionrelative:chatservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{37D9B974-2E2A-4779-921F-E30E39ABD215}|AuthService\\AuthService.csproj|d:\\all\\th kt\u0026tkpm\\microservices\\authservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{37D9B974-2E2A-4779-921F-E30E39ABD215}|AuthService\\AuthService.csproj|solutionrelative:authservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{910FAC8D-C735-41E1-AFF3-51E260D9B2AD}|PaymentService\\PaymentService.csproj|d:\\all\\th_kt_tkpm\\microservices\\paymentservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{910FAC8D-C735-41E1-AFF3-51E260D9B2AD}|PaymentService\\PaymentService.csproj|solutionrelative:paymentservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     }
   ],
   "DocumentGroupContainers": [
@@ -42,7 +26,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Bookmark",
@@ -58,106 +42,54 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Program.cs",
-              "DocumentMoniker": "D:\\All\\TH KT\u0026TKPM\\Microservices\\ProductService\\Program.cs",
-              "RelativeDocumentMoniker": "ProductService\\Program.cs",
-              "ToolTip": "D:\\All\\TH KT\u0026TKPM\\Microservices\\ProductService\\Program.cs",
-              "RelativeToolTip": "ProductService\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-15T06:38:15.588Z",
+              "DocumentIndex": 2,
+              "Title": "PolicyService",
+              "DocumentMoniker": "D:\\All\\TH_KT_TKPM\\Microservices\\PolicyService\\PolicyService.csproj",
+              "RelativeDocumentMoniker": "PolicyService\\PolicyService.csproj",
+              "ToolTip": "D:\\All\\TH_KT_TKPM\\Microservices\\PolicyService\\PolicyService.csproj",
+              "RelativeToolTip": "PolicyService\\PolicyService.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-16T10:43:11.523Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "Program.cs",
-              "DocumentMoniker": "D:\\All\\TH KT\u0026TKPM\\Microservices\\PricingService\\Program.cs",
-              "RelativeDocumentMoniker": "PricingService\\Program.cs",
-              "ToolTip": "D:\\All\\TH KT\u0026TKPM\\Microservices\\PricingService\\Program.cs",
-              "RelativeToolTip": "PricingService\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-15T06:37:38.715Z",
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\All\\TH_KT_TKPM\\Microservices\\PolicyService\\appsettings.json",
+              "RelativeDocumentMoniker": "PolicyService\\appsettings.json",
+              "ToolTip": "D:\\All\\TH_KT_TKPM\\Microservices\\PolicyService\\appsettings.json",
+              "RelativeToolTip": "PolicyService\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-16T10:38:56.374Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Program.cs",
-              "DocumentMoniker": "D:\\All\\TH KT\u0026TKPM\\Microservices\\PolicyService\\Program.cs",
-              "RelativeDocumentMoniker": "PolicyService\\Program.cs",
-              "ToolTip": "D:\\All\\TH KT\u0026TKPM\\Microservices\\PolicyService\\Program.cs",
-              "RelativeToolTip": "PolicyService\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-15T06:37:03.461Z",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\All\\TH_KT_TKPM\\Microservices\\PricingService\\appsettings.json",
+              "RelativeDocumentMoniker": "PricingService\\appsettings.json",
+              "ToolTip": "D:\\All\\TH_KT_TKPM\\Microservices\\PricingService\\appsettings.json",
+              "RelativeToolTip": "PricingService\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-16T10:38:45.955Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "Program.cs",
-              "DocumentMoniker": "D:\\All\\TH KT\u0026TKPM\\Microservices\\PolicySearchService\\Program.cs",
-              "RelativeDocumentMoniker": "PolicySearchService\\Program.cs",
-              "ToolTip": "D:\\All\\TH KT\u0026TKPM\\Microservices\\PolicySearchService\\Program.cs",
-              "RelativeToolTip": "PolicySearchService\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-15T06:36:29.737Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Program.cs",
-              "DocumentMoniker": "D:\\All\\TH KT\u0026TKPM\\Microservices\\PaymentService\\Program.cs",
-              "RelativeDocumentMoniker": "PaymentService\\Program.cs",
-              "ToolTip": "D:\\All\\TH KT\u0026TKPM\\Microservices\\PaymentService\\Program.cs",
-              "RelativeToolTip": "PaymentService\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-15T06:35:59.68Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Program.cs",
-              "DocumentMoniker": "D:\\All\\TH KT\u0026TKPM\\Microservices\\DocumentsService\\Program.cs",
-              "RelativeDocumentMoniker": "DocumentsService\\Program.cs",
-              "ToolTip": "D:\\All\\TH KT\u0026TKPM\\Microservices\\DocumentsService\\Program.cs",
-              "RelativeToolTip": "DocumentsService\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-15T06:33:30.869Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "Program.cs",
-              "DocumentMoniker": "D:\\All\\TH KT\u0026TKPM\\Microservices\\ChatService\\Program.cs",
-              "RelativeDocumentMoniker": "ChatService\\Program.cs",
-              "ToolTip": "D:\\All\\TH KT\u0026TKPM\\Microservices\\ChatService\\Program.cs",
-              "RelativeToolTip": "ChatService\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-15T06:32:55.293Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "Program.cs",
-              "DocumentMoniker": "D:\\All\\TH KT\u0026TKPM\\Microservices\\AuthService\\Program.cs",
-              "RelativeDocumentMoniker": "AuthService\\Program.cs",
-              "ToolTip": "D:\\All\\TH KT\u0026TKPM\\Microservices\\AuthService\\Program.cs",
-              "RelativeToolTip": "AuthService\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-15T06:09:38.042Z",
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\All\\TH_KT_TKPM\\Microservices\\PaymentService\\appsettings.json",
+              "RelativeDocumentMoniker": "PaymentService\\appsettings.json",
+              "ToolTip": "D:\\All\\TH_KT_TKPM\\Microservices\\PaymentService\\appsettings.json",
+              "RelativeToolTip": "PaymentService\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-16T10:38:27.202Z",
               "EditorCaption": ""
             }
           ]

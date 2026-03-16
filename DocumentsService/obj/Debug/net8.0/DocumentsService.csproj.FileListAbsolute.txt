@@ -6,10 +6,19 @@ D:\All\TH KT&TKPM\Microservices\DocumentsService\bin\Debug\net8.0\DocumentsServi
 D:\All\TH KT&TKPM\Microservices\DocumentsService\bin\Debug\net8.0\DocumentsService.runtimeconfig.json
 D:\All\TH KT&TKPM\Microservices\DocumentsService\bin\Debug\net8.0\DocumentsService.dll
 D:\All\TH KT&TKPM\Microservices\DocumentsService\bin\Debug\net8.0\DocumentsService.pdb
+D:\All\TH KT&TKPM\Microservices\DocumentsService\bin\Debug\net8.0\MediatR.dll
+D:\All\TH KT&TKPM\Microservices\DocumentsService\bin\Debug\net8.0\MediatR.Contracts.dll
+D:\All\TH KT&TKPM\Microservices\DocumentsService\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\All\TH KT&TKPM\Microservices\DocumentsService\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\All\TH KT&TKPM\Microservices\DocumentsService\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\All\TH KT&TKPM\Microservices\DocumentsService\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\All\TH KT&TKPM\Microservices\DocumentsService\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\All\TH KT&TKPM\Microservices\DocumentsService\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
 D:\All\TH KT&TKPM\Microservices\DocumentsService\bin\Debug\net8.0\Microsoft.OpenApi.dll
 D:\All\TH KT&TKPM\Microservices\DocumentsService\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
 D:\All\TH KT&TKPM\Microservices\DocumentsService\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
 D:\All\TH KT&TKPM\Microservices\DocumentsService\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\All\TH KT&TKPM\Microservices\DocumentsService\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
 D:\All\TH KT&TKPM\Microservices\DocumentsService\obj\Debug\net8.0\DocumentsService.csproj.AssemblyReference.cache
 D:\All\TH KT&TKPM\Microservices\DocumentsService\obj\Debug\net8.0\rpswa.dswa.cache.json
 D:\All\TH KT&TKPM\Microservices\DocumentsService\obj\Debug\net8.0\DocumentsService.GeneratedMSBuildEditorConfig.editorconfig
@@ -18,6 +27,7 @@ D:\All\TH KT&TKPM\Microservices\DocumentsService\obj\Debug\net8.0\DocumentsServi
 D:\All\TH KT&TKPM\Microservices\DocumentsService\obj\Debug\net8.0\DocumentsService.csproj.CoreCompileInputs.cache
 D:\All\TH KT&TKPM\Microservices\DocumentsService\obj\Debug\net8.0\DocumentsService.MvcApplicationPartsAssemblyInfo.cs
 D:\All\TH KT&TKPM\Microservices\DocumentsService\obj\Debug\net8.0\DocumentsService.MvcApplicationPartsAssemblyInfo.cache
+D:\All\TH KT&TKPM\Microservices\DocumentsService\obj\Debug\net8.0\DocumentsService.sourcelink.json
 D:\All\TH KT&TKPM\Microservices\DocumentsService\obj\Debug\net8.0\rjimswa.dswa.cache.json
 D:\All\TH KT&TKPM\Microservices\DocumentsService\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
 D:\All\TH KT&TKPM\Microservices\DocumentsService\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
@@ -33,3 +43,48 @@ D:\All\TH KT&TKPM\Microservices\DocumentsService\obj\Debug\net8.0\refint\Documen
 D:\All\TH KT&TKPM\Microservices\DocumentsService\obj\Debug\net8.0\DocumentsService.pdb
 D:\All\TH KT&TKPM\Microservices\DocumentsService\obj\Debug\net8.0\DocumentsService.genruntimeconfig.cache
 D:\All\TH KT&TKPM\Microservices\DocumentsService\obj\Debug\net8.0\ref\DocumentsService.dll
+D:\All\TH_KT_TKPM\Microservices\DocumentsService\bin\Debug\net8.0\appsettings.Development.json
+D:\All\TH_KT_TKPM\Microservices\DocumentsService\bin\Debug\net8.0\appsettings.json
+D:\All\TH_KT_TKPM\Microservices\DocumentsService\bin\Debug\net8.0\DocumentsService.staticwebassets.endpoints.json
+D:\All\TH_KT_TKPM\Microservices\DocumentsService\bin\Debug\net8.0\DocumentsService.exe
+D:\All\TH_KT_TKPM\Microservices\DocumentsService\bin\Debug\net8.0\DocumentsService.deps.json
+D:\All\TH_KT_TKPM\Microservices\DocumentsService\bin\Debug\net8.0\DocumentsService.runtimeconfig.json
+D:\All\TH_KT_TKPM\Microservices\DocumentsService\bin\Debug\net8.0\DocumentsService.dll
+D:\All\TH_KT_TKPM\Microservices\DocumentsService\bin\Debug\net8.0\DocumentsService.pdb
+D:\All\TH_KT_TKPM\Microservices\DocumentsService\bin\Debug\net8.0\MediatR.dll
+D:\All\TH_KT_TKPM\Microservices\DocumentsService\bin\Debug\net8.0\MediatR.Contracts.dll
+D:\All\TH_KT_TKPM\Microservices\DocumentsService\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\All\TH_KT_TKPM\Microservices\DocumentsService\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\All\TH_KT_TKPM\Microservices\DocumentsService\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\All\TH_KT_TKPM\Microservices\DocumentsService\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\All\TH_KT_TKPM\Microservices\DocumentsService\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\All\TH_KT_TKPM\Microservices\DocumentsService\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\All\TH_KT_TKPM\Microservices\DocumentsService\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\All\TH_KT_TKPM\Microservices\DocumentsService\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\All\TH_KT_TKPM\Microservices\DocumentsService\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\All\TH_KT_TKPM\Microservices\DocumentsService\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\All\TH_KT_TKPM\Microservices\DocumentsService\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+D:\All\TH_KT_TKPM\Microservices\DocumentsService\obj\Debug\net8.0\DocumentsService.csproj.AssemblyReference.cache
+D:\All\TH_KT_TKPM\Microservices\DocumentsService\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\All\TH_KT_TKPM\Microservices\DocumentsService\obj\Debug\net8.0\DocumentsService.GeneratedMSBuildEditorConfig.editorconfig
+D:\All\TH_KT_TKPM\Microservices\DocumentsService\obj\Debug\net8.0\DocumentsService.AssemblyInfoInputs.cache
+D:\All\TH_KT_TKPM\Microservices\DocumentsService\obj\Debug\net8.0\DocumentsService.AssemblyInfo.cs
+D:\All\TH_KT_TKPM\Microservices\DocumentsService\obj\Debug\net8.0\DocumentsService.csproj.CoreCompileInputs.cache
+D:\All\TH_KT_TKPM\Microservices\DocumentsService\obj\Debug\net8.0\DocumentsService.MvcApplicationPartsAssemblyInfo.cs
+D:\All\TH_KT_TKPM\Microservices\DocumentsService\obj\Debug\net8.0\DocumentsService.MvcApplicationPartsAssemblyInfo.cache
+D:\All\TH_KT_TKPM\Microservices\DocumentsService\obj\Debug\net8.0\DocumentsService.sourcelink.json
+D:\All\TH_KT_TKPM\Microservices\DocumentsService\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\All\TH_KT_TKPM\Microservices\DocumentsService\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\All\TH_KT_TKPM\Microservices\DocumentsService\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\All\TH_KT_TKPM\Microservices\DocumentsService\obj\Debug\net8.0\scopedcss\bundle\DocumentsService.styles.css
+D:\All\TH_KT_TKPM\Microservices\DocumentsService\obj\Debug\net8.0\staticwebassets.build.json
+D:\All\TH_KT_TKPM\Microservices\DocumentsService\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\All\TH_KT_TKPM\Microservices\DocumentsService\obj\Debug\net8.0\staticwebassets.development.json
+D:\All\TH_KT_TKPM\Microservices\DocumentsService\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\All\TH_KT_TKPM\Microservices\DocumentsService\obj\Debug\net8.0\Document.03CBE656.Up2Date
+D:\All\TH_KT_TKPM\Microservices\DocumentsService\obj\Debug\net8.0\DocumentsService.dll
+D:\All\TH_KT_TKPM\Microservices\DocumentsService\obj\Debug\net8.0\refint\DocumentsService.dll
+D:\All\TH_KT_TKPM\Microservices\DocumentsService\obj\Debug\net8.0\DocumentsService.pdb
+D:\All\TH_KT_TKPM\Microservices\DocumentsService\obj\Debug\net8.0\DocumentsService.genruntimeconfig.cache
+D:\All\TH_KT_TKPM\Microservices\DocumentsService\obj\Debug\net8.0\ref\DocumentsService.dll
+D:\All\TH_KT_TKPM\Microservices\DocumentsService\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt

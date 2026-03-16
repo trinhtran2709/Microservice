@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AuthService.Test")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2addf7ac36fa18cdf5a89366f7c7a6d5ab82716b")]
 [assembly: System.Reflection.AssemblyProductAttribute("AuthService.Test")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AuthService.Test")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

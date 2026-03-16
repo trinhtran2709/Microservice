@@ -1,3 +1,24 @@
+D:\All\TH KT&TKPM\Microservices\AuthService\bin\Debug\net8.0\appsettings.Development.json
+D:\All\TH KT&TKPM\Microservices\AuthService\bin\Debug\net8.0\appsettings.json
+D:\All\TH KT&TKPM\Microservices\AuthService\bin\Debug\net8.0\AuthService.staticwebassets.endpoints.json
+D:\All\TH KT&TKPM\Microservices\AuthService\bin\Debug\net8.0\AuthService.exe
+D:\All\TH KT&TKPM\Microservices\AuthService\bin\Debug\net8.0\AuthService.deps.json
+D:\All\TH KT&TKPM\Microservices\AuthService\bin\Debug\net8.0\AuthService.runtimeconfig.json
+D:\All\TH KT&TKPM\Microservices\AuthService\bin\Debug\net8.0\AuthService.dll
+D:\All\TH KT&TKPM\Microservices\AuthService\bin\Debug\net8.0\AuthService.pdb
+D:\All\TH KT&TKPM\Microservices\AuthService\bin\Debug\net8.0\MediatR.dll
+D:\All\TH KT&TKPM\Microservices\AuthService\bin\Debug\net8.0\MediatR.Contracts.dll
+D:\All\TH KT&TKPM\Microservices\AuthService\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\All\TH KT&TKPM\Microservices\AuthService\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\All\TH KT&TKPM\Microservices\AuthService\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\All\TH KT&TKPM\Microservices\AuthService\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\All\TH KT&TKPM\Microservices\AuthService\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\All\TH KT&TKPM\Microservices\AuthService\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\All\TH KT&TKPM\Microservices\AuthService\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\All\TH KT&TKPM\Microservices\AuthService\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\All\TH KT&TKPM\Microservices\AuthService\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\All\TH KT&TKPM\Microservices\AuthService\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\All\TH KT&TKPM\Microservices\AuthService\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
 D:\All\TH KT&TKPM\Microservices\AuthService\obj\Debug\net8.0\AuthService.csproj.AssemblyReference.cache
 D:\All\TH KT&TKPM\Microservices\AuthService\obj\Debug\net8.0\rpswa.dswa.cache.json
 D:\All\TH KT&TKPM\Microservices\AuthService\obj\Debug\net8.0\AuthService.GeneratedMSBuildEditorConfig.editorconfig
@@ -6,3 +27,64 @@ D:\All\TH KT&TKPM\Microservices\AuthService\obj\Debug\net8.0\AuthService.Assembl
 D:\All\TH KT&TKPM\Microservices\AuthService\obj\Debug\net8.0\AuthService.csproj.CoreCompileInputs.cache
 D:\All\TH KT&TKPM\Microservices\AuthService\obj\Debug\net8.0\AuthService.MvcApplicationPartsAssemblyInfo.cs
 D:\All\TH KT&TKPM\Microservices\AuthService\obj\Debug\net8.0\AuthService.MvcApplicationPartsAssemblyInfo.cache
+D:\All\TH KT&TKPM\Microservices\AuthService\obj\Debug\net8.0\AuthService.sourcelink.json
+D:\All\TH KT&TKPM\Microservices\AuthService\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\All\TH KT&TKPM\Microservices\AuthService\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\All\TH KT&TKPM\Microservices\AuthService\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\All\TH KT&TKPM\Microservices\AuthService\obj\Debug\net8.0\scopedcss\bundle\AuthService.styles.css
+D:\All\TH KT&TKPM\Microservices\AuthService\obj\Debug\net8.0\staticwebassets.build.json
+D:\All\TH KT&TKPM\Microservices\AuthService\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\All\TH KT&TKPM\Microservices\AuthService\obj\Debug\net8.0\staticwebassets.development.json
+D:\All\TH KT&TKPM\Microservices\AuthService\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\All\TH KT&TKPM\Microservices\AuthService\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\All\TH KT&TKPM\Microservices\AuthService\obj\Debug\net8.0\AuthServ.2ED0AEC6.Up2Date
+D:\All\TH KT&TKPM\Microservices\AuthService\obj\Debug\net8.0\AuthService.dll
+D:\All\TH KT&TKPM\Microservices\AuthService\obj\Debug\net8.0\refint\AuthService.dll
+D:\All\TH KT&TKPM\Microservices\AuthService\obj\Debug\net8.0\AuthService.pdb
+D:\All\TH KT&TKPM\Microservices\AuthService\obj\Debug\net8.0\AuthService.genruntimeconfig.cache
+D:\All\TH KT&TKPM\Microservices\AuthService\obj\Debug\net8.0\ref\AuthService.dll
+D:\All\TH_KT_TKPM\Microservices\AuthService\bin\Debug\net8.0\appsettings.Development.json
+D:\All\TH_KT_TKPM\Microservices\AuthService\bin\Debug\net8.0\appsettings.json
+D:\All\TH_KT_TKPM\Microservices\AuthService\bin\Debug\net8.0\AuthService.staticwebassets.endpoints.json
+D:\All\TH_KT_TKPM\Microservices\AuthService\bin\Debug\net8.0\AuthService.exe
+D:\All\TH_KT_TKPM\Microservices\AuthService\bin\Debug\net8.0\AuthService.deps.json
+D:\All\TH_KT_TKPM\Microservices\AuthService\bin\Debug\net8.0\AuthService.runtimeconfig.json
+D:\All\TH_KT_TKPM\Microservices\AuthService\bin\Debug\net8.0\AuthService.dll
+D:\All\TH_KT_TKPM\Microservices\AuthService\bin\Debug\net8.0\AuthService.pdb
+D:\All\TH_KT_TKPM\Microservices\AuthService\bin\Debug\net8.0\MediatR.dll
+D:\All\TH_KT_TKPM\Microservices\AuthService\bin\Debug\net8.0\MediatR.Contracts.dll
+D:\All\TH_KT_TKPM\Microservices\AuthService\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\All\TH_KT_TKPM\Microservices\AuthService\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\All\TH_KT_TKPM\Microservices\AuthService\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\All\TH_KT_TKPM\Microservices\AuthService\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\All\TH_KT_TKPM\Microservices\AuthService\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\All\TH_KT_TKPM\Microservices\AuthService\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\All\TH_KT_TKPM\Microservices\AuthService\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\All\TH_KT_TKPM\Microservices\AuthService\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\All\TH_KT_TKPM\Microservices\AuthService\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\All\TH_KT_TKPM\Microservices\AuthService\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\All\TH_KT_TKPM\Microservices\AuthService\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+D:\All\TH_KT_TKPM\Microservices\AuthService\obj\Debug\net8.0\AuthService.csproj.AssemblyReference.cache
+D:\All\TH_KT_TKPM\Microservices\AuthService\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\All\TH_KT_TKPM\Microservices\AuthService\obj\Debug\net8.0\AuthService.GeneratedMSBuildEditorConfig.editorconfig
+D:\All\TH_KT_TKPM\Microservices\AuthService\obj\Debug\net8.0\AuthService.AssemblyInfoInputs.cache
+D:\All\TH_KT_TKPM\Microservices\AuthService\obj\Debug\net8.0\AuthService.AssemblyInfo.cs
+D:\All\TH_KT_TKPM\Microservices\AuthService\obj\Debug\net8.0\AuthService.csproj.CoreCompileInputs.cache
+D:\All\TH_KT_TKPM\Microservices\AuthService\obj\Debug\net8.0\AuthService.MvcApplicationPartsAssemblyInfo.cs
+D:\All\TH_KT_TKPM\Microservices\AuthService\obj\Debug\net8.0\AuthService.MvcApplicationPartsAssemblyInfo.cache
+D:\All\TH_KT_TKPM\Microservices\AuthService\obj\Debug\net8.0\AuthService.sourcelink.json
+D:\All\TH_KT_TKPM\Microservices\AuthService\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\All\TH_KT_TKPM\Microservices\AuthService\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\All\TH_KT_TKPM\Microservices\AuthService\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\All\TH_KT_TKPM\Microservices\AuthService\obj\Debug\net8.0\scopedcss\bundle\AuthService.styles.css
+D:\All\TH_KT_TKPM\Microservices\AuthService\obj\Debug\net8.0\staticwebassets.build.json
+D:\All\TH_KT_TKPM\Microservices\AuthService\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\All\TH_KT_TKPM\Microservices\AuthService\obj\Debug\net8.0\staticwebassets.development.json
+D:\All\TH_KT_TKPM\Microservices\AuthService\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\All\TH_KT_TKPM\Microservices\AuthService\obj\Debug\net8.0\AuthServ.2ED0AEC6.Up2Date
+D:\All\TH_KT_TKPM\Microservices\AuthService\obj\Debug\net8.0\AuthService.dll
+D:\All\TH_KT_TKPM\Microservices\AuthService\obj\Debug\net8.0\refint\AuthService.dll
+D:\All\TH_KT_TKPM\Microservices\AuthService\obj\Debug\net8.0\AuthService.pdb
+D:\All\TH_KT_TKPM\Microservices\AuthService\obj\Debug\net8.0\AuthService.genruntimeconfig.cache
+D:\All\TH_KT_TKPM\Microservices\AuthService\obj\Debug\net8.0\ref\AuthService.dll
+D:\All\TH_KT_TKPM\Microservices\AuthService\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt

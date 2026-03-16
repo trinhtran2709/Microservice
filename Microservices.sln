@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.36414.22 d17.14
+VisualStudioVersion = 17.14.36414.22
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PaymentService.Api", "PaymentService.Api\PaymentService.Api.csproj", "{E2519213-8676-4ACB-BBB6-F5E6C78C4C15}"
 EndProject
@@ -45,11 +45,80 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PolicyService", "PolicyServ
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PolicyService.Test", "PolicyService.Test\PolicyService.Test.csproj", "{4FB5F3AA-4504-4F84-A39A-C0D88A6A79C5}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AuthService.Api", "AuthService.Api\AuthService.Api.csproj", "{3B39EAF1-83FC-4AE6-9756-AE8DF494225D}"
-EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AuthService", "AuthService\AuthService.csproj", "{37D9B974-2E2A-4779-921F-E30E39ABD215}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AuthService.Test", "AuthService.Test\AuthService.Test.csproj", "{03BBCBB3-D559-49DD-859D-83800566CBF7}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "postgres", "postgres", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+	ProjectSection(SolutionItems) = preProject
+		..\th4\postgres\createdatabases.sql = ..\th4\postgres\createdatabases.sql
+		..\th4\postgres\Dockerfile = ..\th4\postgres\Dockerfile
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "scripts", "scripts", "{9E04B21E-3386-40F9-B989-F59539BA0DD4}"
+	ProjectSection(SolutionItems) = preProject
+		..\th4\scripts\app-build.sh = ..\th4\scripts\app-build.sh
+		..\th4\scripts\app-down.sh = ..\th4\scripts\app-down.sh
+		..\th4\scripts\app-logs.sh = ..\th4\scripts\app-logs.sh
+		..\th4\scripts\app-run.sh = ..\th4\scripts\app-run.sh
+		..\th4\scripts\app.yml = ..\th4\scripts\app.yml
+		..\th4\scripts\build-without-tests.bat = ..\th4\scripts\build-without-tests.bat
+		..\th4\scripts\build-without-tests.sh = ..\th4\scripts\build-without-tests.sh
+		..\th4\scripts\build.bat = ..\th4\scripts\build.bat
+		..\th4\scripts\build.sh = ..\th4\scripts\build.sh
+		..\th4\scripts\infra-build.sh = ..\th4\scripts\infra-build.sh
+		..\th4\scripts\infra-down.sh = ..\th4\scripts\infra-down.sh
+		..\th4\scripts\infra-logs.sh = ..\th4\scripts\infra-logs.sh
+		..\th4\scripts\infra-run.sh = ..\th4\scripts\infra-run.sh
+		..\th4\scripts\infra.yml = ..\th4\scripts\infra.yml
+		..\th4\scripts\rabbitmq-isolated.conf = ..\th4\scripts\rabbitmq-isolated.conf
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Web", "Web", "{FE803C48-261D-4830-9F7E-378AE35A5730}"
+	ProjectSection(SolutionItems) = preProject
+		..\th4\Web\.dockerignore = ..\th4\Web\.dockerignore
+		..\th4\Web\.env-example = ..\th4\Web\.env-example
+		..\th4\Web\.gitignore = ..\th4\Web\.gitignore
+		..\th4\Web\babel.config.js = ..\th4\Web\babel.config.js
+		..\th4\Web\Dockerfile = ..\th4\Web\Dockerfile
+		..\th4\Web\nginx.conf = ..\th4\Web\nginx.conf
+		..\th4\Web\package-lock.json = ..\th4\Web\package-lock.json
+		..\th4\Web\package.json = ..\th4\Web\package.json
+		..\th4\Web\README.md = ..\th4\Web\README.md
+		..\th4\Web\yarn.lock = ..\th4\Web\yarn.lock
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "eureka-server", "eureka-server", "{67CCB45F-194A-4069-B2C5-05980569494A}"
+	ProjectSection(SolutionItems) = preProject
+		..\th4\eureka-server\build.gradle = ..\th4\eureka-server\build.gradle
+		..\th4\eureka-server\Dockerfile = ..\th4\eureka-server\Dockerfile
+		..\th4\eureka-server\gradlew = ..\th4\eureka-server\gradlew
+		..\th4\eureka-server\gradlew.bat = ..\th4\eureka-server\gradlew.bat
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AuthService.Api", "AuthService.Api\AuthService.Api.csproj", "{0D662E8A-431D-753E-CE2D-5CED3050ED5F}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "BlazorWasmClient", "BlazorWasmClient", "{06CE1D1A-3CDF-4745-99C9-919B4FD80A7B}"
+	ProjectSection(SolutionItems) = preProject
+		BlazorWasmClient\App.razor = BlazorWasmClient\App.razor
+		BlazorWasmClient\BlazorWasmClient.csproj = BlazorWasmClient\BlazorWasmClient.csproj
+		BlazorWasmClient\GlobalUsings.cs = BlazorWasmClient\GlobalUsings.cs
+		BlazorWasmClient\Program.cs = BlazorWasmClient\Program.cs
+		BlazorWasmClient\_Imports.razor = BlazorWasmClient\_Imports.razor
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "AgentPortalApiGateway", "AgentPortalApiGateway", "{8020F75D-2FD5-4201-A6FF-074A582A8530}"
+	ProjectSection(SolutionItems) = preProject
+		AgentPortalApiGateway\AgentPortalApiGateway.csproj = AgentPortalApiGateway\AgentPortalApiGateway.csproj
+		AgentPortalApiGateway\AppSettings.cs = AgentPortalApiGateway\AppSettings.cs
+		AgentPortalApiGateway\appsettings.Development.json = AgentPortalApiGateway\appsettings.Development.json
+		AgentPortalApiGateway\appsettings.docker.json = AgentPortalApiGateway\appsettings.docker.json
+		AgentPortalApiGateway\appsettings.json = AgentPortalApiGateway\appsettings.json
+		AgentPortalApiGateway\Dockerfile = AgentPortalApiGateway\Dockerfile
+		AgentPortalApiGateway\ocelot.docker.json = AgentPortalApiGateway\ocelot.docker.json
+		AgentPortalApiGateway\ocelot.json = AgentPortalApiGateway\ocelot.json
+		AgentPortalApiGateway\Program.cs = AgentPortalApiGateway\Program.cs
+	EndProjectSection
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -141,10 +210,6 @@ Global
 		{4FB5F3AA-4504-4F84-A39A-C0D88A6A79C5}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{4FB5F3AA-4504-4F84-A39A-C0D88A6A79C5}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{4FB5F3AA-4504-4F84-A39A-C0D88A6A79C5}.Release|Any CPU.Build.0 = Release|Any CPU
-		{3B39EAF1-83FC-4AE6-9756-AE8DF494225D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{3B39EAF1-83FC-4AE6-9756-AE8DF494225D}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{3B39EAF1-83FC-4AE6-9756-AE8DF494225D}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{3B39EAF1-83FC-4AE6-9756-AE8DF494225D}.Release|Any CPU.Build.0 = Release|Any CPU
 		{37D9B974-2E2A-4779-921F-E30E39ABD215}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{37D9B974-2E2A-4779-921F-E30E39ABD215}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{37D9B974-2E2A-4779-921F-E30E39ABD215}.Release|Any CPU.ActiveCfg = Release|Any CPU
@@ -153,6 +218,10 @@ Global
 		{03BBCBB3-D559-49DD-859D-83800566CBF7}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{03BBCBB3-D559-49DD-859D-83800566CBF7}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{03BBCBB3-D559-49DD-859D-83800566CBF7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0D662E8A-431D-753E-CE2D-5CED3050ED5F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0D662E8A-431D-753E-CE2D-5CED3050ED5F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0D662E8A-431D-753E-CE2D-5CED3050ED5F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0D662E8A-431D-753E-CE2D-5CED3050ED5F}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

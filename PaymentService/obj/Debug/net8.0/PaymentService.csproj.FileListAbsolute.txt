@@ -6,10 +6,19 @@ D:\All\TH KT&TKPM\Microservices\PaymentService\bin\Debug\net8.0\PaymentService.d
 D:\All\TH KT&TKPM\Microservices\PaymentService\bin\Debug\net8.0\PaymentService.runtimeconfig.json
 D:\All\TH KT&TKPM\Microservices\PaymentService\bin\Debug\net8.0\PaymentService.dll
 D:\All\TH KT&TKPM\Microservices\PaymentService\bin\Debug\net8.0\PaymentService.pdb
+D:\All\TH KT&TKPM\Microservices\PaymentService\bin\Debug\net8.0\MediatR.dll
+D:\All\TH KT&TKPM\Microservices\PaymentService\bin\Debug\net8.0\MediatR.Contracts.dll
+D:\All\TH KT&TKPM\Microservices\PaymentService\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\All\TH KT&TKPM\Microservices\PaymentService\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\All\TH KT&TKPM\Microservices\PaymentService\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\All\TH KT&TKPM\Microservices\PaymentService\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\All\TH KT&TKPM\Microservices\PaymentService\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\All\TH KT&TKPM\Microservices\PaymentService\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
 D:\All\TH KT&TKPM\Microservices\PaymentService\bin\Debug\net8.0\Microsoft.OpenApi.dll
 D:\All\TH KT&TKPM\Microservices\PaymentService\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
 D:\All\TH KT&TKPM\Microservices\PaymentService\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
 D:\All\TH KT&TKPM\Microservices\PaymentService\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\All\TH KT&TKPM\Microservices\PaymentService\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
 D:\All\TH KT&TKPM\Microservices\PaymentService\obj\Debug\net8.0\PaymentService.csproj.AssemblyReference.cache
 D:\All\TH KT&TKPM\Microservices\PaymentService\obj\Debug\net8.0\rpswa.dswa.cache.json
 D:\All\TH KT&TKPM\Microservices\PaymentService\obj\Debug\net8.0\PaymentService.GeneratedMSBuildEditorConfig.editorconfig
@@ -18,6 +27,7 @@ D:\All\TH KT&TKPM\Microservices\PaymentService\obj\Debug\net8.0\PaymentService.A
 D:\All\TH KT&TKPM\Microservices\PaymentService\obj\Debug\net8.0\PaymentService.csproj.CoreCompileInputs.cache
 D:\All\TH KT&TKPM\Microservices\PaymentService\obj\Debug\net8.0\PaymentService.MvcApplicationPartsAssemblyInfo.cs
 D:\All\TH KT&TKPM\Microservices\PaymentService\obj\Debug\net8.0\PaymentService.MvcApplicationPartsAssemblyInfo.cache
+D:\All\TH KT&TKPM\Microservices\PaymentService\obj\Debug\net8.0\PaymentService.sourcelink.json
 D:\All\TH KT&TKPM\Microservices\PaymentService\obj\Debug\net8.0\rjimswa.dswa.cache.json
 D:\All\TH KT&TKPM\Microservices\PaymentService\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
 D:\All\TH KT&TKPM\Microservices\PaymentService\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
@@ -33,3 +43,48 @@ D:\All\TH KT&TKPM\Microservices\PaymentService\obj\Debug\net8.0\refint\PaymentSe
 D:\All\TH KT&TKPM\Microservices\PaymentService\obj\Debug\net8.0\PaymentService.pdb
 D:\All\TH KT&TKPM\Microservices\PaymentService\obj\Debug\net8.0\PaymentService.genruntimeconfig.cache
 D:\All\TH KT&TKPM\Microservices\PaymentService\obj\Debug\net8.0\ref\PaymentService.dll
+D:\All\TH_KT_TKPM\Microservices\PaymentService\bin\Debug\net8.0\appsettings.Development.json
+D:\All\TH_KT_TKPM\Microservices\PaymentService\bin\Debug\net8.0\appsettings.json
+D:\All\TH_KT_TKPM\Microservices\PaymentService\bin\Debug\net8.0\PaymentService.staticwebassets.endpoints.json
+D:\All\TH_KT_TKPM\Microservices\PaymentService\bin\Debug\net8.0\PaymentService.exe
+D:\All\TH_KT_TKPM\Microservices\PaymentService\bin\Debug\net8.0\PaymentService.deps.json
+D:\All\TH_KT_TKPM\Microservices\PaymentService\bin\Debug\net8.0\PaymentService.runtimeconfig.json
+D:\All\TH_KT_TKPM\Microservices\PaymentService\bin\Debug\net8.0\PaymentService.dll
+D:\All\TH_KT_TKPM\Microservices\PaymentService\bin\Debug\net8.0\PaymentService.pdb
+D:\All\TH_KT_TKPM\Microservices\PaymentService\bin\Debug\net8.0\MediatR.dll
+D:\All\TH_KT_TKPM\Microservices\PaymentService\bin\Debug\net8.0\MediatR.Contracts.dll
+D:\All\TH_KT_TKPM\Microservices\PaymentService\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\All\TH_KT_TKPM\Microservices\PaymentService\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\All\TH_KT_TKPM\Microservices\PaymentService\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\All\TH_KT_TKPM\Microservices\PaymentService\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\All\TH_KT_TKPM\Microservices\PaymentService\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\All\TH_KT_TKPM\Microservices\PaymentService\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\All\TH_KT_TKPM\Microservices\PaymentService\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\All\TH_KT_TKPM\Microservices\PaymentService\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\All\TH_KT_TKPM\Microservices\PaymentService\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\All\TH_KT_TKPM\Microservices\PaymentService\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\All\TH_KT_TKPM\Microservices\PaymentService\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+D:\All\TH_KT_TKPM\Microservices\PaymentService\obj\Debug\net8.0\PaymentService.csproj.AssemblyReference.cache
+D:\All\TH_KT_TKPM\Microservices\PaymentService\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\All\TH_KT_TKPM\Microservices\PaymentService\obj\Debug\net8.0\PaymentService.GeneratedMSBuildEditorConfig.editorconfig
+D:\All\TH_KT_TKPM\Microservices\PaymentService\obj\Debug\net8.0\PaymentService.AssemblyInfoInputs.cache
+D:\All\TH_KT_TKPM\Microservices\PaymentService\obj\Debug\net8.0\PaymentService.AssemblyInfo.cs
+D:\All\TH_KT_TKPM\Microservices\PaymentService\obj\Debug\net8.0\PaymentService.csproj.CoreCompileInputs.cache
+D:\All\TH_KT_TKPM\Microservices\PaymentService\obj\Debug\net8.0\PaymentService.MvcApplicationPartsAssemblyInfo.cs
+D:\All\TH_KT_TKPM\Microservices\PaymentService\obj\Debug\net8.0\PaymentService.MvcApplicationPartsAssemblyInfo.cache
+D:\All\TH_KT_TKPM\Microservices\PaymentService\obj\Debug\net8.0\PaymentService.sourcelink.json
+D:\All\TH_KT_TKPM\Microservices\PaymentService\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\All\TH_KT_TKPM\Microservices\PaymentService\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\All\TH_KT_TKPM\Microservices\PaymentService\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\All\TH_KT_TKPM\Microservices\PaymentService\obj\Debug\net8.0\scopedcss\bundle\PaymentService.styles.css
+D:\All\TH_KT_TKPM\Microservices\PaymentService\obj\Debug\net8.0\staticwebassets.build.json
+D:\All\TH_KT_TKPM\Microservices\PaymentService\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\All\TH_KT_TKPM\Microservices\PaymentService\obj\Debug\net8.0\staticwebassets.development.json
+D:\All\TH_KT_TKPM\Microservices\PaymentService\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\All\TH_KT_TKPM\Microservices\PaymentService\obj\Debug\net8.0\PaymentS.0CEDD34D.Up2Date
+D:\All\TH_KT_TKPM\Microservices\PaymentService\obj\Debug\net8.0\PaymentService.dll
+D:\All\TH_KT_TKPM\Microservices\PaymentService\obj\Debug\net8.0\refint\PaymentService.dll
+D:\All\TH_KT_TKPM\Microservices\PaymentService\obj\Debug\net8.0\PaymentService.pdb
+D:\All\TH_KT_TKPM\Microservices\PaymentService\obj\Debug\net8.0\PaymentService.genruntimeconfig.cache
+D:\All\TH_KT_TKPM\Microservices\PaymentService\obj\Debug\net8.0\ref\PaymentService.dll
+D:\All\TH_KT_TKPM\Microservices\PaymentService\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt

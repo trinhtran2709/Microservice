@@ -5,7 +5,20 @@ D:\All\TH KT&TKPM\Microservices\AuthService.Api\obj\Debug\net8.0\AuthService.Api
 D:\All\TH KT&TKPM\Microservices\AuthService.Api\obj\Debug\net8.0\AuthService.Api.AssemblyInfoInputs.cache
 D:\All\TH KT&TKPM\Microservices\AuthService.Api\obj\Debug\net8.0\AuthService.Api.AssemblyInfo.cs
 D:\All\TH KT&TKPM\Microservices\AuthService.Api\obj\Debug\net8.0\AuthService.Api.csproj.CoreCompileInputs.cache
+D:\All\TH KT&TKPM\Microservices\AuthService.Api\obj\Debug\net8.0\AuthService.Api.sourcelink.json
 D:\All\TH KT&TKPM\Microservices\AuthService.Api\obj\Debug\net8.0\AuthService.Api.dll
 D:\All\TH KT&TKPM\Microservices\AuthService.Api\obj\Debug\net8.0\refint\AuthService.Api.dll
 D:\All\TH KT&TKPM\Microservices\AuthService.Api\obj\Debug\net8.0\AuthService.Api.pdb
 D:\All\TH KT&TKPM\Microservices\AuthService.Api\obj\Debug\net8.0\ref\AuthService.Api.dll
+D:\All\TH_KT_TKPM\Microservices\AuthService.Api\bin\Debug\net8.0\AuthService.Api.deps.json
+D:\All\TH_KT_TKPM\Microservices\AuthService.Api\bin\Debug\net8.0\AuthService.Api.dll
+D:\All\TH_KT_TKPM\Microservices\AuthService.Api\bin\Debug\net8.0\AuthService.Api.pdb
+D:\All\TH_KT_TKPM\Microservices\AuthService.Api\obj\Debug\net8.0\AuthService.Api.GeneratedMSBuildEditorConfig.editorconfig
+D:\All\TH_KT_TKPM\Microservices\AuthService.Api\obj\Debug\net8.0\AuthService.Api.AssemblyInfoInputs.cache
+D:\All\TH_KT_TKPM\Microservices\AuthService.Api\obj\Debug\net8.0\AuthService.Api.AssemblyInfo.cs
+D:\All\TH_KT_TKPM\Microservices\AuthService.Api\obj\Debug\net8.0\AuthService.Api.csproj.CoreCompileInputs.cache
+D:\All\TH_KT_TKPM\Microservices\AuthService.Api\obj\Debug\net8.0\AuthService.Api.sourcelink.json
+D:\All\TH_KT_TKPM\Microservices\AuthService.Api\obj\Debug\net8.0\AuthService.Api.dll
+D:\All\TH_KT_TKPM\Microservices\AuthService.Api\obj\Debug\net8.0\refint\AuthService.Api.dll
+D:\All\TH_KT_TKPM\Microservices\AuthService.Api\obj\Debug\net8.0\AuthService.Api.pdb
+D:\All\TH_KT_TKPM\Microservices\AuthService.Api\obj\Debug\net8.0\ref\AuthService.Api.dll

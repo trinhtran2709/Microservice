@@ -5,7 +5,20 @@ D:\All\TH KT&TKPM\Microservices\PolicyService.Api\obj\Debug\net8.0\PolicyService
 D:\All\TH KT&TKPM\Microservices\PolicyService.Api\obj\Debug\net8.0\PolicyService.Api.AssemblyInfoInputs.cache
 D:\All\TH KT&TKPM\Microservices\PolicyService.Api\obj\Debug\net8.0\PolicyService.Api.AssemblyInfo.cs
 D:\All\TH KT&TKPM\Microservices\PolicyService.Api\obj\Debug\net8.0\PolicyService.Api.csproj.CoreCompileInputs.cache
+D:\All\TH KT&TKPM\Microservices\PolicyService.Api\obj\Debug\net8.0\PolicyService.Api.sourcelink.json
 D:\All\TH KT&TKPM\Microservices\PolicyService.Api\obj\Debug\net8.0\PolicyService.Api.dll
 D:\All\TH KT&TKPM\Microservices\PolicyService.Api\obj\Debug\net8.0\refint\PolicyService.Api.dll
 D:\All\TH KT&TKPM\Microservices\PolicyService.Api\obj\Debug\net8.0\PolicyService.Api.pdb
 D:\All\TH KT&TKPM\Microservices\PolicyService.Api\obj\Debug\net8.0\ref\PolicyService.Api.dll
+D:\All\TH_KT_TKPM\Microservices\PolicyService.Api\bin\Debug\net8.0\PolicyService.Api.deps.json
+D:\All\TH_KT_TKPM\Microservices\PolicyService.Api\bin\Debug\net8.0\PolicyService.Api.dll
+D:\All\TH_KT_TKPM\Microservices\PolicyService.Api\bin\Debug\net8.0\PolicyService.Api.pdb
+D:\All\TH_KT_TKPM\Microservices\PolicyService.Api\obj\Debug\net8.0\PolicyService.Api.GeneratedMSBuildEditorConfig.editorconfig
+D:\All\TH_KT_TKPM\Microservices\PolicyService.Api\obj\Debug\net8.0\PolicyService.Api.AssemblyInfoInputs.cache
+D:\All\TH_KT_TKPM\Microservices\PolicyService.Api\obj\Debug\net8.0\PolicyService.Api.AssemblyInfo.cs
+D:\All\TH_KT_TKPM\Microservices\PolicyService.Api\obj\Debug\net8.0\PolicyService.Api.csproj.CoreCompileInputs.cache
+D:\All\TH_KT_TKPM\Microservices\PolicyService.Api\obj\Debug\net8.0\PolicyService.Api.sourcelink.json
+D:\All\TH_KT_TKPM\Microservices\PolicyService.Api\obj\Debug\net8.0\PolicyService.Api.dll
+D:\All\TH_KT_TKPM\Microservices\PolicyService.Api\obj\Debug\net8.0\refint\PolicyService.Api.dll
+D:\All\TH_KT_TKPM\Microservices\PolicyService.Api\obj\Debug\net8.0\PolicyService.Api.pdb
+D:\All\TH_KT_TKPM\Microservices\PolicyService.Api\obj\Debug\net8.0\ref\PolicyService.Api.dll

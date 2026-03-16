@@ -5514,11 +5514,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\All\\TH KT&TKPM\\Microservices\\PricingService.Test\\PricingService.Test.csproj",
+      "projectUniqueName": "D:\\All\\TH_KT_TKPM\\Microservices\\PricingService.Test\\PricingService.Test.csproj",
       "projectName": "PricingService.Test",
-      "projectPath": "D:\\All\\TH KT&TKPM\\Microservices\\PricingService.Test\\PricingService.Test.csproj",
+      "projectPath": "D:\\All\\TH_KT_TKPM\\Microservices\\PricingService.Test\\PricingService.Test.csproj",
       "packagesPath": "C:\\Users\\Dan Trinh\\.nuget\\packages\\",
-      "outputPath": "D:\\All\\TH KT&TKPM\\Microservices\\PricingService.Test\\obj\\",
+      "outputPath": "D:\\All\\TH_KT_TKPM\\Microservices\\PricingService.Test\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

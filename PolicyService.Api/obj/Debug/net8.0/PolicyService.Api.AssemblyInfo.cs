@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PolicyService.Api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2addf7ac36fa18cdf5a89366f7c7a6d5ab82716b")]
 [assembly: System.Reflection.AssemblyProductAttribute("PolicyService.Api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PolicyService.Api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
