@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\All\\TH_KT_TKPM\\Microservices\\PricingService\\PricingService.csproj": {}
+    "D:\\All\\TH KT&TKPM\\Microservices\\PricingService\\PricingService.csproj": {}
   },
   "projects": {
-    "D:\\All\\TH_KT_TKPM\\Microservices\\PricingService\\PricingService.csproj": {
+    "D:\\All\\TH KT&TKPM\\Microservices\\PricingService\\PricingService.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\All\\TH_KT_TKPM\\Microservices\\PricingService\\PricingService.csproj",
+        "projectUniqueName": "D:\\All\\TH KT&TKPM\\Microservices\\PricingService\\PricingService.csproj",
         "projectName": "PricingService",
-        "projectPath": "D:\\All\\TH_KT_TKPM\\Microservices\\PricingService\\PricingService.csproj",
+        "projectPath": "D:\\All\\TH KT&TKPM\\Microservices\\PricingService\\PricingService.csproj",
         "packagesPath": "C:\\Users\\Dan Trinh\\.nuget\\packages\\",
-        "outputPath": "D:\\All\\TH_KT_TKPM\\Microservices\\PricingService\\obj\\",
+        "outputPath": "D:\\All\\TH KT&TKPM\\Microservices\\PricingService\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
